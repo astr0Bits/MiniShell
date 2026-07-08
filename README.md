@@ -113,9 +113,6 @@ mini$hell> exit
 
 Built as a final project for **CSC308 – Operating Systems**, Abu Dhabi University, to gain hands-on experience with Unix system calls and process management concepts.
 
-## Author
-
-**Dalal**
 
 ## References
 
